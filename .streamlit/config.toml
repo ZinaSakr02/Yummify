@@ -1,0 +1,32 @@
+# Place this file at  .streamlit/config.toml  (next to app2.py, i.e. where you run streamlit run)
+# Palette: #51271d #fee0c4 #e44c40 #cb2127 #f8a41c #cc6600 #abb94b #7b8b41 #bf8e73 #f6efeb
+
+[theme]
+base = "light"
+font = "'Averia Serif Libre':https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@300;400;700&display=swap"
+headingFont = "'Averia Serif Libre':https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@300;400;700&display=swap"
+
+# Main app
+primaryColor = "#cb2127"
+backgroundColor = "#fee0c4"
+secondaryBackgroundColor = "#fee0c4"
+titleColor = "#b91c21"
+textColor = "#51271d"
+linkColor = "#cb2127"
+borderColor = "#bf8e73"
+baseRadius = "full" # round corners
+
+# Named colors used by Streamlit for avatars, alerts, badges and :color[text]
+redColor = "#cb2127"
+orangeColor = "#cc6600"
+yellowColor = "#f8a41c"
+greenColor = "#7b8b41"
+grayColor = "#bf8e73"
+
+# Sidebar
+[theme.sidebar]
+backgroundColor = "#932F2F"           # dark brown
+secondaryBackgroundColor = "#932F2F"  # dark brown, keeps the sidebar palette consistent
+textColor = "#fee0c4"                 # peach text
+primaryColor = "#f8a41c"              # amber hover / focus
+borderColor = "#bf8e73"
