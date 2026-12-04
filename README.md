@@ -9,7 +9,7 @@ Yummify is a Streamlit recipe assistant. It combines a Groq-hosted language mode
 - Catalog-backed recipe ingredients and directions.
 - Ingredient recognition against the recipe catalog, with a clarification prompt for unrecognized terms.
 - General-knowledge substitutions for recognizable recipes, presented as adaptations rather than verified catalog entries.
-- English and Arabic and even more languages conversation support.
+- English, Arabic and even more languages conversation support.
 
 ## Run the app
 
